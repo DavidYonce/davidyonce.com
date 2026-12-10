@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="David Yonce’s biomedical engineering portfolio, research interests and interactive projects.">
+  <title>Projects · David Yonce</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a class="brand" href="index.html">David Yonce<span>.</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About me</a><a href="projects.html" aria-current="page">Projects</a></nav></header>
+  <main id="main"><section class="opening"><p class="label">Project collection</p><h1>Interactive <em>studies.</em></h1><p class="lead">Two browser experiments in measurement and mechanics. Adjust the controls to explore each model.</p></section><div class="filters" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All studies</button><button data-filter="signal" aria-pressed="false">Signal processing</button><button data-filter="beam" aria-pressed="false">Mechanics</button></div>
+<section class="study" id="signal"><div><small>01 / Signal processing</small><h2>Signal &amp; noise</h2><p>A moving average combines neighboring samples. Increase the window to suppress fast oscillations and observe how the peak flattens.</p></div><div class="instrument"><canvas width="640" height="240" id="wave" role="img" aria-label="Raw signal in gray and centered moving average in teal"></canvas><p>Gray · raw signal &nbsp; / &nbsp; Teal · moving average</p><label for="window">Window width</label><input id="window" type="range" min="1" max="41" step="2" value="9"><output for="window">9 samples</output></div></section>
+<section class="study" id="beam"><div><small>02 / Mechanics</small><h2>A beam under load</h2><p>A rectangular beam is fixed at one end. At a constant tip load, doubling its thickness reduces its predicted tip deflection eightfold.</p><details><summary>Model assumptions</summary><p>Linear elastic, small-deflection beam theory. Length 100 mm, width 10 mm, modulus 70 GPa, tip load 1 N. Tip deflection = FL³/(3EI), with I = width × thickness³/12. The drawing exaggerates displacement.</p></details></div><div class="instrument"><canvas width="640" height="240" id="bend" role="img" aria-label="Schematic of a cantilever bending under a downward tip load"></canvas><label for="thick">Beam thickness</label><input id="thick" type="range" min="2" max="8" step=".25" value="3"><output for="thick"></output></div></section></main>
+  <footer><span>David Yonce · UConn Biomedical Engineering</span><a href="https://github.com/davidyonce">GitHub ↗</a></footer>
+</body>
+</html>
