@@ -42,6 +42,11 @@ footer,
 figcaption {
   justify-content: space-between;
 }
+.social {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
 header {
   padding: 1.3rem 0;
   border-bottom: 1px solid var(--line);
